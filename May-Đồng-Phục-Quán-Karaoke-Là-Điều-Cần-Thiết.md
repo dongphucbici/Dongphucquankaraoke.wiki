@@ -1,4 +1,4 @@
-May đồng phục quán karaole là xu hướng mà hầu hết các đơn vị kinh doanh quan tâm hiện nay. Nếu bạn đang phân vân về việc đầu tư đồng phục cho nhân viên trong quán karaoke của mình thì hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
+[May đồng phục quán karaoke](https://github.com/dongphucbici/Dongphucquankaraoke/wiki/May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Karaoke-L%C3%A0-%C4%90i%E1%BB%81u-C%E1%BA%A7n-Thi%E1%BA%BFt) là xu hướng mà hầu hết các đơn vị kinh doanh quan tâm hiện nay. Nếu bạn đang phân vân về việc đầu tư đồng phục cho nhân viên trong quán karaoke của mình thì hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
 
 ## Lựa Chọn Đồng Phục Quán Karaoke Cần Chú Ý Gì?
 ### Chọn lựa áo đồng phục quán karaoke đẹp thì phải tìm một đội ngũ thiết kế giỏi
